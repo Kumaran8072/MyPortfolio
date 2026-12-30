@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio",
+  "description": "A warm minimalist editorial personal portfolio showcasing selected product and engineering work.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
