@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Check, Github, Linkedin, Mail, MapPin } from 'lucide-react';
+import { Check, FileText, Github, Linkedin, Mail, MapPin } from 'lucide-react';
 import type { ProfileInfo } from '../types/project';
 import { copyToClipboard, getSafeHttpUrl } from '../utils/safe';
 
@@ -108,6 +108,16 @@ export function Header({ profile }: HeaderProps) {
             <span>LinkedIn</span>
           </a>
         )}
+
+        <a
+          href="/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 font-medium text-[#1E4D3B] hover:text-[#15382B] transition-colors duration-200 whitespace-nowrap shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E4D3B]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#FCFBFA]"
+        >
+          <FileText className="w-[15px] h-[15px] shrink-0" aria-hidden="true" />
+          <span>Resume</span>
+        </a>
 
         <span className="inline-flex items-center gap-1.5 text-[#555956] sm:ml-auto whitespace-nowrap shrink-0">
           <MapPin className="w-[15px] h-[15px] text-[#828682] shrink-0" aria-hidden="true" />

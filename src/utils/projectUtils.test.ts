@@ -32,7 +32,7 @@ test('safe URL helpers allow only http/https and never throw', () => {
   assert.equal(getSafeHostname('https://www.example.com/path'), 'example.com');
   assert.equal(getSafeHostname('not a url'), '');
   assert.equal(normalizeUrl('aurvi-study-hub.vercel.app/'), 'https://aurvi-study-hub.vercel.app/');
-  assert.equal(isSafeHttpUrl('https://github.com/Kumaran8072/TapNseve'), true);
+  assert.equal(isSafeHttpUrl('https://github.com/Kumaran8072/TapNserve'), true);
   assert.equal(isSafeHttpUrl('javascript:alert(1)'), false);
   assert.equal(isSafeHttpUrl('ftp://example.com'), false);
   assert.equal(getDisplayHost('https://aurvi-study-hub.vercel.app/'), 'aurvi-study-hub.vercel.app');
@@ -194,7 +194,7 @@ test('validateProjectForm enforces required fields and allows optional liveUrl/g
     impact: '',
     deploymentNote: 'Runs on XAMPP.',
     liveUrl: '',
-    githubUrl: 'github.com/Kumaran8072/TapNseve',
+    githubUrl: 'github.com/Kumaran8072/TapNserve',
     imageUrl: '',
     screenshots: [],
   });

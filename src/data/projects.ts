@@ -80,7 +80,7 @@ export const initialProjects: Project[] = [
     status: 'not-deployed',
     deploymentNote:
       'Completed locally on XAMPP (PHP/MySQL). Source code available on GitHub.',
-    githubUrl: 'https://github.com/Kumaran8072/TapNseve',
+    githubUrl: 'https://github.com/Kumaran8072/TapNserve',
     impact:
       'Designed a structured relational MySQL schema and multi-role PHP workflow cleanly separating customer bookings, worker listings, and admin approval controls inside a modular codebase (css, js, images, includes, database).',
   },
